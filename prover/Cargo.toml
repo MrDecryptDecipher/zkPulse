@@ -1,0 +1,23 @@
+[package]
+name = "prover"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+probe-common = { path = "../probe-common" }
+p3-baby-bear.workspace = true
+p3-commit.workspace = true
+p3-fri.workspace = true
+p3-matrix.workspace = true
+p3-symmetric.workspace = true
+p3-challenger.workspace = true
+p3-merkle-tree.workspace = true
+p3-keccak.workspace = true
+p3-field.workspace = true
+p3-air.workspace = true
+p3-uni-stark.workspace = true
+p3-dft.workspace = true
+serde.workspace = true
+bincode.workspace = true
+rand.workspace = true
+anyhow.workspace = true

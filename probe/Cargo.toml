@@ -1,0 +1,16 @@
+[package]
+name = "probe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+probe-common = { path = "../probe-common" }
+env_logger.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+log.workspace = true
+libc.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+aya.workspace = true
+aya-log.workspace = true

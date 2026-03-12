@@ -1,0 +1,34 @@
+syntax = "proto3";
+package telemetry;
+
+message TelemetrySubmission {
+    // The Kyber768 encapsulated shared secret (cipher text)
+    bytes encapsulated_key = 1;
+
+    // The AES-GCM nonce
+    bytes nonce = 2;
+
+    // The AES-GCM encrypted FRI proof payload
+    bytes encrypted_payload = 3;
+
+    // Optional container metadata for namespace-aware logging
+    string container_id = 4;
+}
+
+enum MitigationAction {
+    ACTION_NONE = 0;
+    ACTION_KILL_PROCESS = 1;
+    ACTION_KILL_CONTAINER = 2;
+}
+
+message TelemetryResponse {
+    bool success = 1;
+    string message = 2;
+    MitigationAction action = 3;
+    uint32 target_pid = 4;
+    string target_container = 5;
+}
+
+service ZkpulseSentinel {
+    rpc SubmitTelemetry (TelemetrySubmission) returns (TelemetryResponse);
+}

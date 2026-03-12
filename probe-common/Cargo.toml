@@ -1,0 +1,7 @@
+[package]
+name = "probe-common"
+version = "0.1.0"
+edition = "2021"
+# no_std for use in eBPF
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "probe-ebpf"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+probe-common = { path = "../probe-common" }
+aya-ebpf.workspace = true
+aya-log-ebpf.workspace = true
+
+[build-dependencies]

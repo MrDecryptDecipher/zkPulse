@@ -1,0 +1,17 @@
+[package]
+name = "zkpulse-sentinel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+shield = { path = "../shield" }
+tonic.workspace = true
+tokio.workspace = true
+pqcrypto-kyber.workspace = true
+pqcrypto-traits.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+serde_json.workspace = true
+tower-http.workspace = true
+ethers = "2.0.14"
+hex = { workspace = true }

@@ -1,0 +1,21 @@
+{
+  "name": "zkpulse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "hardhat": "^3.1.12"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "solc": "^0.8.34"
+  }
+}

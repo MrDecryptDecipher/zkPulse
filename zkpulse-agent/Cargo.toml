@@ -1,0 +1,24 @@
+[package]
+name = "zkpulse-agent"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+prover = { path = "../prover" }
+shield = { path = "../shield" }
+probe-common = { path = "../probe-common" }
+tokio.workspace = true
+tonic.workspace = true
+pqcrypto-kyber.workspace = true
+pqcrypto-traits.workspace = true
+anyhow.workspace = true
+log.workspace = true
+env_logger.workspace = true
+bincode.workspace = true
+bytes.workspace = true
+hex.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+aya.workspace = true
+aya-log.workspace = true
+

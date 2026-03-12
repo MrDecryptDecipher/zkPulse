@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zkpulse | Active Mitigation Coprocessor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb primary"></div>
+        <div class="glow-orb secondary"></div>
+    </div>
+
+    <main class="dashboard">
+        <header class="header">
+            <div class="logo">
+                <span class="pulse-ring"></span>
+                <h1>ZKPULSE</h1>
+            </div>
+            <div class="system-status">
+                <span class="status-indicator online"></span>
+                <span>Sentinel Coprocessor Online</span>
+            </div>
+        </header>
+
+        <section class="metrics-grid">
+            <div class="card stat-card">
+                <h3>STARK Proofs Verified</h3>
+                <div class="stat-value" id="proofs-count">0</div>
+            </div>
+            <div class="card stat-card">
+                <h3>Threats Mitigated</h3>
+                <div class="stat-value threat-stat" id="threats-count">0</div>
+            </div>
+            <div class="card stat-card">
+                <h3>Connected Agents</h3>
+                <div class="stat-value" id="agents-count">1</div>
+            </div>
+        </section>
+
+        <section class="main-content">
+            <div class="card log-card">
+                <h2>Real-time Threat Mitigation Matrix</h2>
+                <div class="table-container">
+                    <table id="alerts-table">
+                        <thead>
+                            <tr>
+                                <th>TIMESTAMP</th>
+                                <th>PID</th>
+                                <th>PEAK MEMORY</th>
+                                <th>HEURISTIC REASON</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody id="alerts-body">
+                            <!-- Rows dynamically populated -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

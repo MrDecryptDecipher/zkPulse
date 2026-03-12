@@ -1,0 +1,46 @@
+# Rust
+/target*
+/alternate_target*
+/stable_build
+/foundry_bin
+/node_modules
+/artifacts
+!/artifacts/ZkpulseAudit.abi.json
+**/*.rs.bk
+.gemini/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# Logs and Debug Output
+*.txt
+*.log
+agent_final_*.txt
+sentinel_final_*.txt
+build_*.txt
+cargo_*.txt
+*.json
+!p3-dft/**
+!package.json
+!package-lock.json
+!hardhat.config.js
+!deploy.js
+!shield/proto/telemetry.proto
+
+# JavaScript / Node
+node_modules/
+.npm
+/artifacts/*
+!/artifacts/ZkpulseAudit.abi.json
+
+# Environment
+.env
+.env.*
+
+# OS specific
+.DS_Store
+Thumbs.db
