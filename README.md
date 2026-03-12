@@ -113,8 +113,9 @@ graph LR
 
     Sentinel -->|Add NodeIdentity| R
     Agent -->|Query NodeIdentity| R
-
-    Note over R: Bypasses Windows "Access Denied" (OS Error 5)<br/>heuristic blocks on shared filesystem binaries.
+    
+    Annotation["Bypasses Windows 'Access Denied' (OS Error 5)<br/>heuristic blocks on shared filesystem binaries."]
+    R -.- Annotation
 ```
 
 ## 2. Why ZkPulse? (The Structural Problem)
